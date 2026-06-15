@@ -1,0 +1,22 @@
+PODS:
+  - Kingfisher (8.8.1)
+  - SVProgressHUD (2.3.1):
+    - SVProgressHUD/Core (= 2.3.1)
+  - SVProgressHUD/Core (2.3.1)
+
+DEPENDENCIES:
+  - Kingfisher
+  - SVProgressHUD
+
+SPEC REPOS:
+  trunk:
+    - Kingfisher
+    - SVProgressHUD
+
+SPEC CHECKSUMS:
+  Kingfisher: b6c16059112dd6bdadf3d7ae01472ea1ef01a6b8
+  SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
+
+PODFILE CHECKSUM: a68193f83abe4784e8559aca0ece953bef685f4d
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,6 @@
+framework module Pods_MovieApps {
+  umbrella header "Pods-MovieApps-umbrella.h"
+
+  export *
+  module * { export * }
+}
